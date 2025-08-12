@@ -1,0 +1,329 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: white; /* Nền trắng */
+    color: #ff69b4; /* Chữ hồng */
+}
+
+/* HEADER TRÊN */
+.top-bar {
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 20px;
+    color: #ff69b4;
+}
+
+.left-section {
+    display: flex;
+    align-items: center;
+}
+
+.logo-header {
+    height: 40px;
+    margin-right: 10px;
+}
+
+.server-name {
+    font-weight: bold;
+    font-size: 20px;
+    color: #ff69b4;
+}
+
+.right-section a {
+    color: #ff69b4;
+    text-decoration: none;
+    font-size: 13px;
+    margin-left: 15px;
+}
+
+.right-section img {
+    height: 16px;
+    vertical-align: middle;
+}
+
+.main-menu {
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.menu-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.menu-left .logo-header {
+    height: 40px;
+}
+
+.menu-left .server-name {
+    font-weight: bold;
+    font-size: 18px;
+    color: #ff69b4;
+}
+
+.menu-right a {
+    padding: 14px 20px;
+    text-decoration: none;
+    color: #ff69b4;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.menu-right a:hover {
+    background-color: #ffe6f0; /* Hồng nhạt */
+}
+
+.menu-right a.active {
+    background-color: #ffb6c1; /* Hồng pastel */
+}
+
+/* PHẦN GIỚI THIỆU */
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px;
+    text-align: center;
+}
+
+.about {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.logo-section {
+    text-align: center;
+    max-width: 300px;
+}
+
+.logo {
+    width: 100%;
+    max-width: 250px;
+}
+
+.subtitle {
+    color: #ff99cc;
+    font-size: 14px;
+    margin-top: -10px;
+}
+
+.description {
+    max-width: 500px;
+    text-align: left;
+}
+
+.description h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #ff69b4;
+}
+
+.description p {
+    line-height: 1.6;
+    font-size: 14px;
+    color: #ff69b4;
+}
+
+.social-icons {
+    margin-top: 15px;
+}
+
+.social-icons img {
+    width: 28px;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+.social-icons img:hover {
+    transform: scale(1.1);
+}
+
+footer {
+    margin-top: 40px;
+    font-size: 12px;
+    text-align: center;
+    color: #ff99cc;
+}
+
+.credit {
+    margin-top: 5px;
+}
+
+/* HERO SECTION */
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    background-color: white;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.hero-left img {
+    max-width: 500px;
+    height: auto;
+}
+
+.hero-right {
+    text-align: center;
+}
+
+.hero-title {
+    font-size: 80px;
+    font-weight: bold;
+    color: #ff69b4;
+    text-shadow: 0 0 10px #ff99cc;
+    margin-top: -10px;  
+    margin-bottom: 20px;
+}
+
+.hero-info {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.info-box {
+    background: linear-gradient(to bottom, #ffb6c1, #ff69b4);
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-align: center;
+    min-width: 120px;
+}
+
+.info-label {
+    display: block;
+    font-size: 12px;
+    color: white;
+    font-weight: bold;
+}
+
+.info-value {
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+}
+
+.play-btn {
+    display: inline-block;
+    background: linear-gradient(to right, #ffb6c1, #ff69b4);
+    color: white;
+    padding: 12px 30px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.play-btn:hover {
+    background: linear-gradient(to right, #ffd6e0, #ff85a2);
+}
+
+/* STEPS */
+.steps {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: white;
+    margin-top: -45px;
+    border-top: 1px solid #ff69b4;
+    border-bottom: 1px solid #ff69b4;
+    width: 100vw; 
+}
+
+.steps h2 {
+    font-size: 28px;
+    margin-bottom: 40px;
+    color: #ff69b4;
+    text-shadow: 0 0 10px #ff99cc;
+}
+
+.step-list {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.step-item {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 280px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-decoration: none;
+    color: #ff69b4;
+}
+
+.step-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px rgba(255, 174, 200, 0.6);
+}
+
+.step-number {
+    background: linear-gradient(to right, #ffb6c1, #ff69b4);
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    width: 50px;
+    height: 50px;
+    margin: 0 auto 15px auto;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.step-item h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #ff69b4;
+}
+
+.step-item p {
+    font-size: 14px;
+    color: #ff99cc;
+}
+
+.step-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: linear-gradient(to right, #ffb6c1, #ff69b4);
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.step-btn:hover {
+    background: linear-gradient(to right, #ffd6e0, #ff85a2);
+    transform: scale(1.05);
+}
+
+.step-image {
+    float: left;
+    margin-right: 10px;
+    width: 330px;    
+    position: relative;
+    left: 100px;   
+}
+
+.step-image img {
+    width: 100%;
+    height: auto;
+}
